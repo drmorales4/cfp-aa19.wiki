@@ -19,3 +19,5 @@ Por dentro del repositorio es de esta manera
 ![1paso](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/1paso.png?raw=true)
 9. Ahi ingresaremos lo siguiente: git clone [dirección del repositorio]
 La dirección del repositorio que necesitamos para ponerla ahí la encontramos:
+![3paso](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/3paso.png?raw=true)
+10. Cuando pongamos: git clone [dirección del repositorio], tomara un tiempo para cargarse
