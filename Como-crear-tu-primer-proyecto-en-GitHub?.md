@@ -7,3 +7,4 @@ https://git-scm.com/
 3. Una vez creada la cuenta iniciaremos sesión en GitHub para empezar a crear nuestro primer proyecto.
 4. Nos dirigimos a la parte superior derecha para crear un nuevo repositorio
 ![newreposi](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/new%20repository.png?raw=true)
+5. Una vez que hayamos seleccionado la opción para crear un nuevo repositorio nos pedirá un nombre y una descripción, también nos deja ponerlo si lo queremos ponerlo publico o privado, una vez que tengamos los datos escritos le damos a la opción “Crear repositorio”.
