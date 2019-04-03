@@ -3,4 +3,4 @@
 1. Como primero, lo que haremos sera Descargar e instalar Git en tu ordenador: 
 https://git-scm.com/
 ![iconoGiit](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/gitcontroldeversiones-icono.png?raw=true)
-2. Debemos crear una cuenta en GitHub
+2. Debemos crear una cuenta en GitHub ingresando en la siguiente dirección: https://github.com/
