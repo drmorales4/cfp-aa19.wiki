@@ -16,3 +16,6 @@ Por dentro del repositorio es de esta manera
 7. Ahora nos dirigimos alguna parte de nuestro computador y crearemos una carpeta, daremos clic derecho en la carpeta para que se habra las opciones y le daremos en la opcion "Git Bash Here"
 ![bash](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/gitBash.png?raw=true)
 8. Una vez pulsado el "Git Bash Here" nos aparece una ventana de esta forma
+![1paso](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/1paso.png?raw=true)
+9. Ahi ingresaremos lo siguiente: git clone [dirección del repositorio]
+La dirección del repositorio que necesitamos para ponerla ahí la encontramos:
