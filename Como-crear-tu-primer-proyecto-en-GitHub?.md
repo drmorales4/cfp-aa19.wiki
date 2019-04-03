@@ -4,3 +4,5 @@
 https://git-scm.com/
 ![iconoGiit](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/gitcontroldeversiones-icono.png?raw=true)
 2. Debemos crear una cuenta en GitHub ingresando en la siguiente dirección: https://github.com/
+3. Una vez creada la cuenta iniciaremos sesión en GitHub para empezar a crear nuestro primer proyecto.
+4. 
