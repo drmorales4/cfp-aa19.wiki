@@ -10,3 +10,4 @@ https://git-scm.com/
 5. Una vez que hayamos seleccionado la opción para crear un nuevo repositorio nos pedirá un nombre y una descripción, también nos deja ponerlo si lo queremos ponerlo publico o privado, una vez que tengamos los datos escritos le damos a la opción “Crear repositorio”:
 
 ![creando](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/createe.png?raw=true)
+6. Una vez creado el proyecto, sale una pagina de información 
