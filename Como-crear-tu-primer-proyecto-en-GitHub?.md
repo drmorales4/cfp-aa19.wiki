@@ -13,3 +13,5 @@ https://git-scm.com/
 6. Una vez creado el proyecto, sale una pagina de información
 ![paginformacion](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/1_s8F2t9nI2yG1YHf8wS5VAw.png?raw=true)
 Por dentro del repositorio es de esta manera 
+![pordentro](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/dentroRepositorioi.png?raw=true)
+7. Ahora nos dirigimos alguna parte de nuestro computador y crearemos una carpeta, daremos clic derecho en la carpeta para que se habra las opciones y le daremos en la opcion "Git Bash Here"
