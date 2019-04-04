@@ -20,5 +20,5 @@ Por dentro del repositorio es de esta manera
 9. Ahi ingresaremos lo siguiente: git clone [dirección del repositorio]
 La dirección del repositorio que necesitamos para ponerla ahí la encontramos:
 ![3paso](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/3paso.png?raw=true)
-10. Cuando pongamos: git clone [dirección del repositorio], tomara un tiempo para cargarse
+10. Cuando pongamos: git clone [dirección del repositorio], tomara un tiempo para cargarse y ya aparecerá en la carpeta todo lo que tengas en el repositorio de GitHub
 ![2paso](https://github.com/drmorales4/cfp-aa19/blob/master/Imagenes/2paso.png?raw=true)
